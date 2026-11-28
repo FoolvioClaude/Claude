@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat,66,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,-1,0,0,0,100,100,0,0,1,5,3,2,90,90,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:00:03.79,Sub,,0,0,0,,30 novembre, buon terzo compleanno
+Dialogue: 0,0:00:03.81,0:00:05.60,Sub,,0,0,0,,piccolo grande Leonardo,
+Dialogue: 0,0:00:06.01,0:00:07.36,Sub,,0,0,0,,sembra ieri che ti stringevo
+Dialogue: 0,0:00:07.38,0:00:09.13,Sub,,0,0,0,,tra le braccia per la prima volta
+Dialogue: 0,0:00:09.15,0:00:11.11,Sub,,0,0,0,,e oggi eccoti qui,
+Dialogue: 0,0:00:11.13,0:00:12.58,Sub,,0,0,0,,un ometto curioso,
+Dialogue: 0,0:00:12.60,0:00:14.38,Sub,,0,0,0,,pieno di vita e capace di riempire
+Dialogue: 0,0:00:14.40,0:00:16.40,Sub,,0,0,0,,le nostre giornate con un solo
+Dialogue: 0,0:00:16.42,0:00:17.37,Sub,,0,0,0,,sorriso.
+Dialogue: 0,0:00:17.68,0:00:20.07,Sub,,0,0,0,,Guardarti crescere è la meraviglia
+Dialogue: 0,0:00:20.09,0:00:21.76,Sub,,0,0,0,,più grande della mia vita.
+Dialogue: 0,0:00:21.95,0:00:23.19,Sub,,0,0,0,,Sei arrivato a completare
+Dialogue: 0,0:00:23.21,0:00:24.43,Sub,,0,0,0,,il nostro mondo,
+Dialogue: 0,0:00:24.46,0:00:25.95,Sub,,0,0,0,,portando una luce speciale
+Dialogue: 0,0:00:25.97,0:00:27.62,Sub,,0,0,0,,e regalando al tuo fratellino
+Dialogue: 0,0:00:27.64,0:00:30.19,Sub,,0,0,0,,maggiore un compagno di giochi,
+Dialogue: 0,0:00:30.21,0:00:31.70,Sub,,0,0,0,,di risate e di avventure
+Dialogue: 0,0:00:31.72,0:00:32.65,Sub,,0,0,0,,per la vita.
+Dialogue: 0,0:00:34.04,0:00:36.51,Sub,,0,0,0,,Vedervi insieme, complici e uniti,
+Dialogue: 0,0:00:36.53,0:00:37.63,Sub,,0,0,0,,fa scoppiare il cuore
+Dialogue: 0,0:00:37.65,0:00:39.61,Sub,,0,0,0,,di questa mamma innamorata persa
+Dialogue: 0,0:00:39.63,0:00:41.04,Sub,,0,0,0,,di entrambi.
+Dialogue: 0,0:00:41.06,0:00:42.36,Sub,,0,0,0,,Siete la mia forza,
+Dialogue: 0,0:00:42.38,0:00:44.12,Sub,,0,0,0,,il mio orgoglio e tutto l'amore
+Dialogue: 0,0:00:44.14,0:00:45.91,Sub,,0,0,0,,che potessi mai desiderare.
+Dialogue: 0,0:00:46.03,0:00:48.28,Sub,,0,0,0,,Auguri al bambino più dolce,
+Dialogue: 0,0:00:48.30,0:00:50.36,Sub,,0,0,0,,più affettuoso, più tenero
+Dialogue: 0,0:00:50.38,0:00:52.57,Sub,,0,0,0,,e irrisistibilmente coccolone
+Dialogue: 0,0:00:52.59,0:00:54.50,Sub,,0,0,0,,che potessi desiderare.
+Dialogue: 0,0:00:55.46,0:00:56.83,Sub,,0,0,0,,Continua a esplorare il mondo
+Dialogue: 0,0:00:56.85,0:00:58.66,Sub,,0,0,0,,con quegli occhi pieni di stupore
+Dialogue: 0,0:00:58.68,0:01:00.75,Sub,,0,0,0,,e con la tua allegria spontanea
+Dialogue: 0,0:01:00.77,0:01:01.87,Sub,,0,0,0,,e contagiosa.
+Dialogue: 0,0:01:01.89,0:01:03.30,Sub,,0,0,0,,Buon compleanno amore mio,
+Dialogue: 0,0:01:03.32,0:01:05.58,Sub,,0,0,0,,con tutto il mio cuore la tua mamma
+Dialogue: 0,0:01:05.60,0:01:06.96,Sub,,0,0,0,,che ti ama da morire.
